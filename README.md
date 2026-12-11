@@ -1,5 +1,7 @@
 # go-api-starter
 
+<a href="https://engine.ekilie.cloud/status/cargo-delivery-lbnwazm5" target="_blank" rel="noopener noreferrer"><img src="https://engine.ekilie.cloud/badge/cargo-delivery-lbnwazm5.svg" alt="Deployed on Ekilie" height="28" loading="lazy"></a>
+
 Production-ready Go API starter built with Gin + GORM, including JWT auth, RBAC, and a three-service background job architecture.
 
 ## Architecture
